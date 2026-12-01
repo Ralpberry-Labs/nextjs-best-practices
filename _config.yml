@@ -1,0 +1,6 @@
+title: "Next.js Best Practices: App Router Guide for Routing, Data Fetching, Caching, Server Actions, Performance and Security"
+description: "Next.js App Router best practices for Next.js 16: project structure, routing, Server Components, data fetching, Cache Components and use cache, revalidation, Server Actions, Proxy, SEO, performance and security, with examples and a production checklist."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
